@@ -9,3 +9,12 @@ The purpose of this laboratory work is to learn the basics of Git and GitHub.
 ## Author
 
 Yana
+
+## Basic Git Commands
+
+- git init - initialize a repository
+- git add - prepare changes
+- git commit - save changes
+- git push - upload changes to GitHub
+
+This section was added in vetka-2.
